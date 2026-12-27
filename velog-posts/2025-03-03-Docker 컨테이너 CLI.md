@@ -5,7 +5,7 @@ categories: Velog
 link: https://velog.io/@kim_taixi/Docker-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-CLI
 ---
 
-<h2 id="격리-기술">격리 기술</h2>
+<h2>격리 기술</h2>
 <ul>
 <li>chroot : 프로세스의 루트 디렉토리를 변경, 격상하여 가상의 루트 디렉터리를 생성</li>
 <li>Pivot_root : 루트 파일시스템 자체를 바꿔 컨테이너가 전용 루트 파일 시스템을 가지도록 함</li>

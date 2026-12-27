@@ -6,7 +6,7 @@ link: https://velog.io/@kim_taixi/docker-image
 ---
 
 <p><img alt="" src="https://velog.velcdn.com/images/kim_taixi/post/a15ace88-7c02-4735-96ed-edc51121ee4c/image.png" /></p>
-<h3 id="명령어">명령어</h3>
+<h3>명령어</h3>
 <p>registry : Dockerfile을 통해 생성된 이미지을 통해 생성된 이미지를 저장하는곳 </p>
 <p><strong>tag</strong> : 주소 </p>
 <p><strong>tar</strong> : 묶음 </p>

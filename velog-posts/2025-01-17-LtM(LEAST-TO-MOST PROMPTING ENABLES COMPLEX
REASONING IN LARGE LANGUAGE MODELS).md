@@ -14,7 +14,7 @@ link: https://velog.io/@kim_taixi/LtMLEAST-TO-MOST-PROMPTING-ENABLES-COMPLEXREAS
 <p><strong>Decomposition (문제 분해)</strong></p>
 <p>과정: </p>
 <ul>
-<li><p>주어진 문제를 여러 개의 <strong>하위 문제(subproblems)</strong>로 쪼개는 방법에 대한 예시를 프롬프트로 제시</p>
+<li><p>주어진 문제를 여러 개의 **하위 문제(subproblems)**로 쪼개는 방법에 대한 예시를 프롬프트로 제시</p>
 </li>
 <li><p>모델은 이러한 예시를 참고하여 복잡한 문제를 작고 해결 가능한 하위 문제들로 분해</p>
 </li>
